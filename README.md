@@ -43,7 +43,7 @@ The notebooks perform several analysis tasks, depending on the available data:
 
 1. **Data collection:** Retrieve and organize archival observations from astronomical surveys/catalogues.
 2. **Light curve generation:** Plot source brightness or flux as a function of time.
-3. **Variability analysis:** Calculate fractional variability (\(F_{\mathrm{var}}\)) to quantify brightness fluctuations.
+3. **Variability analysis:** Calculate fractional variability -Fvar- to quantify brightness fluctuations.
 4. **Outlier filtering:** Apply sigma clipping to identify and exclude extreme measurements for comparison.
 5. **Temporal comparison:** Examine source activity relative to the KM3NeT neutrino event.
 6. **Multiwavelength investigation:** Compare observational behavior across different wavelength bands.
