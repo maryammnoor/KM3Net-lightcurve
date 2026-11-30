@@ -1,11 +1,11 @@
-"ROSAT.ipynb" contains the plotting of the hammer prjection of the list of ROSAT sources "ROSAT.txt" found in the catalog https://heasarc.gsfc.nasa.gov/w3browse/rosat/rass2rxs.html
-"ROSAT.lightcurve.ipynb" plots the lightcurves of 5 sources that lie within the KM3NeT event region. the data was extracted from a FITS file downloaded from the same catalog.
+"ROSAT.ipynb" contains the plotting of the hammer prjection of the list of ROSAT sources "ROSAT.txt", found in the catalog https://heasarc.gsfc.nasa.gov/w3browse/rosat/rass2rxs.html
+"ROSAT.lightcurve.ipynb" plots the lightcurves of 5 sources that lie within the KM3NeT event region. The data were extracted from a FITS file downloaded from the same catalog.
 
 How to find the FITS file:
-1- go to the catalog https://heasarc.gsfc.nasa.gov/w3browse/rosat/rass2rxs.html .
-2- click on the top left "browse" hyperlink.
-3- go to the top left "main search form".
-4- enter the coordinates (94.3 -7.8) and search radius (3 degrees), select "ROSAT", and start search.
-5- on "Query Results", select all data products listed.
-6- go to "Data Product Retrieval", and click "Preview and Retrieve".
-7- download the FITS file of "Lightcurve (rp201458n00_ltc.fits.Z)".
+1- Go to the catalog https://heasarc.gsfc.nasa.gov/w3browse/rosat/rass2rxs.html .
+2- Click on the top left "browse" hyperlink.
+3- Go to the top left "main search form".
+4- Enter the coordinates (94.3 -7.8) and search radius (3 degrees), select "ROSAT", and start search.
+5- On "Query Results", select all data products listed.
+6- Go to "Data Product Retrieval", and click "Preview and Retrieve".
+7- Download the FITS file of "Lightcurve (rp201458n00_ltc.fits.Z)".
