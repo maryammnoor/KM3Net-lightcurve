@@ -1,6 +1,4 @@
-# KM3NeT Event – Multiwavelength Light Curve Analysis
-
-## Overview
+# KM3NeT Event Research project: The KM3-230213A event multi-wavelength archival search
 
 This repository contains Python scripts and Jupyter notebooks for the multiwavelength analysis of astronomical sources located within the region of the KM3NeT high-energy neutrino event.
 
