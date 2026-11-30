@@ -6,6 +6,12 @@ The project aims to investigate the temporal variability of potential astrophysi
 
 Light curves are generated and analyzed to identify brightness variations, examine possible flaring activity, and investigate the behavior of sources around the neutrino event.
 
+**KM3NeT Event Coordinates:** RA=94.3° Dec=-7.8° (J2000)
+**Event Detection Time:**  MJD = 59988.0533299
+**Containment Radius Used in this Analysis:** 3 Degrees (99%)
+
+Nature article: https://www.nature.com/articles/s41586-024-08543-1.pdf
+
 ## Data and Surveys
 
 Observations from several astronomical surveys and facilities incorporated in this analysis:
