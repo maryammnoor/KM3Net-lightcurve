@@ -24,11 +24,11 @@ Observations from several astronomical surveys and facilities incorporated in th
 | TUORLA | Optical | Optical monitoring observations |
 | KAIT | Optical | Optical survey observations |
 
-## Analysis Methods
+## Main Analysis Methods
 
 The notebooks perform several analysis tasks, depending on the available data:
 
-1. **Data collection:** Retrieve and organize archival observations from astronomical surveys.
+1. **Data collection:** Retrieve and organize archival observations from astronomical surveys/catalogues.
 2. **Light curve generation:** Plot source brightness or flux as a function of time.
 3. **Variability analysis:** Calculate fractional variability (\(F_{\mathrm{var}}\)) to quantify brightness fluctuations.
 4. **Outlier filtering:** Apply sigma clipping to identify and exclude extreme measurements for comparison.
@@ -38,4 +38,5 @@ The notebooks perform several analysis tasks, depending on the available data:
 ## Scientific Objective
 
 The primary objective is to investigate whether astronomical sources within the KM3NeT event region exhibit significant variability or flaring activity that could be relevant to identifying potential neutrino counterparts.
+
 This multiwavelength approach helps characterize candidate sources and provides observational information for further studies of possible associations between high-energy neutrinos and astrophysical activity.
