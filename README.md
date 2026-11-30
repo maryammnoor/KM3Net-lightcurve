@@ -17,6 +17,7 @@ Observations from several astronomical surveys and facilities incorporated in th
 | TESS | Optical |
 | TUORLA | Optical |
 | KAIT | Optical |
+| AZT8 | Optical |
 | OVRO | Radio |
 | MOJAVE | Radio |
 | VLBA / VLBI | Radio |
