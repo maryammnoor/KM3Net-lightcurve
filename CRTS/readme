@@ -1,5 +1,6 @@
-here is the plotting of the lightcurves for each source within the KM3NeT region, using CRTS data extracted from their catalog http://crts.caltech.edu/ .
+in "optical_crts.ipynb" is the plotting of the lightcurves for each source within the KM3NeT region, using CRTS data extracted from their catalog http://crts.caltech.edu/ .
 the list of data used is found in "CRTSdata.csv" file.
+the top 5 sources of highest flux variability were selected.
 
 how to accesss the data from the catalog:
 - go to http://nesssi.cacr.caltech.edu/DataRelease/
