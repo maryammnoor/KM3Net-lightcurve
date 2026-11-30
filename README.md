@@ -15,14 +15,14 @@ Observations from several astronomical surveys and facilities incorporated in th
 | ZTF | Optical |
 | CRTS | Optical |
 | TESS | Optical |
+| TUORLA | Optical |
+| KAIT | Optical |
 | OVRO | Radio |
 | MOJAVE | Radio |
 | VLBA / VLBI | Radio |
 | Swift-XRT | X-ray |
 | ROSAT | X-ray |
 | Fermi-LAT | Gamma-ray |
-| TUORLA | Optical |
-| KAIT | Optical |
 
 ## Main Analysis Methods
 
