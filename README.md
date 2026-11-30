@@ -20,7 +20,7 @@ Observations from several astronomical surveys and facilities incorporated in th
 | VLBA / VLBI | Radio |
 | Swift-XRT | X-ray |
 | ROSAT | X-ray |
-| Fermi-LAT |
+| Fermi-LAT | Gamma-ray |
 | TUORLA | Optical |
 | KAIT | Optical |
 
