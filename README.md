@@ -10,19 +10,19 @@ Light curves are generated and analyzed to identify brightness variations, exami
 
 Observations from several astronomical surveys and facilities incorporated in this analysis:
 
-| Survey | Wavelength | Description |
-|---|---|---|
-| ZTF | Optical | Optical light curve analysis and variability measurements |
-| CRTS | Optical | Historical optical light curves and variability analysis |
-| TESS | Optical | Space-based photometric observations |
-| OVRO | Radio | Radio light curve analysis |
-| MOJAVE | Radio | Radio observations of compact astrophysical sources |
-| VLBA / VLBI | Radio | Radio interferometric observations |
-| Swift-XRT | X-ray | X-ray source observations |
-| ROSAT | X-ray | Archival X-ray source data |
-| Fermi-LAT | Gamma-ray | High-energy gamma-ray observations |
-| TUORLA | Optical | Optical monitoring observations |
-| KAIT | Optical | Optical survey observations |
+| Survey | Wavelength |
+|---|---|
+| ZTF | Optical |
+| CRTS | Optical |
+| TESS | Optical |
+| OVRO | Radio |
+| MOJAVE | Radio |
+| VLBA / VLBI | Radio |
+| Swift-XRT | X-ray |
+| ROSAT | X-ray |
+| Fermi-LAT |
+| TUORLA | Optical |
+| KAIT | Optical |
 
 ## Main Analysis Methods
 
