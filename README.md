@@ -8,7 +8,7 @@ Light curves are generated and analyzed to identify brightness variations, exami
 
 ## Data and Surveys
 
-The analysis incorporates observations from several astronomical surveys and facilities:
+Observations from several astronomical surveys and facilities incorporated in this analysis:
 
 | Survey | Wavelength | Description |
 |---|---|---|
@@ -38,7 +38,4 @@ The notebooks perform several analysis tasks, depending on the available data:
 ## Scientific Objective
 
 The primary objective is to investigate whether astronomical sources within the KM3NeT event region exhibit significant variability or flaring activity that could be relevant to identifying potential neutrino counterparts.
-
 This multiwavelength approach helps characterize candidate sources and provides observational information for further studies of possible associations between high-energy neutrinos and astrophysical activity.
-
-**Note:** Temporal or positional coincidence alone does not establish a physical association with the neutrino event.
